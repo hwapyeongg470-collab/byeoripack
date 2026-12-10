@@ -1,0 +1,412 @@
+/* 벼리팩 page CSS: what sits inside the visuals and the kit lacks.
+   Design A (die-cut stickers, the calculator, the die-line) in the client's logo colours. */
+:root {
+  --kraft: #b08d62;        /* the logo's tape stripe */
+  --kraft-2: #e8dbc4;      /* the calculator card */
+  --kraft-deep: #6e5333;   /* fold lines */
+  --die: #fffdfa;          /* the white die-cut edge */
+  --die-shadow: 5px 6px 0 var(--p-ink);
+}
+body { word-break: keep-all; }
+
+/* the client's logo: the horizontal lock-up, cropped to its marks */
+.logo { display: block; width: 121px; height: 40px; background: url("logo.png") no-repeat -107.6px -42px / 345.4px 115.2px; }
+
+/* die-cut sticker: white edge and a hard ink shadow (design A) */
+.diecut { border: 6px solid var(--die); border-radius: var(--r-lg); box-shadow: var(--die-shadow); }
+
+/* worries: three stickers, each with its photograph */
+.fills { list-style: none; margin: 0; padding: 0; }
+.fill { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-5); overflow: hidden; }
+.fill__pic { margin: calc(var(--s-5) * -1) calc(var(--s-5) * -1) var(--s-3); height: 200px; overflow: hidden; }
+.fill__pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fill--brand { background: var(--p-accent); color: var(--p-accent-ink); }
+.fill--kraft { background: var(--kraft-2); color: var(--p-ink); }
+.fill--ink { background: var(--p-ink); color: var(--p-bg); }
+.fill__q { font-weight: 600; font-size: 18px; }
+.fill__fig { margin-top: auto; font: 700 var(--t-h2)/1.2 var(--font-text); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.fill__a { font-size: 16px; line-height: 1.5; }
+
+/* the statement */
+#promise .mo-wh__text { font-family: var(--font-display); }
+
+/* price rows: name, condition line, start price in the display face */
+.prices > li { row-gap: var(--s-2); align-items: baseline; }
+.prices .rows__name { font-size: 18px; font-weight: 600; line-height: 1.4; }
+.prices > li > p { font-size: 16px; line-height: 1.5; color: var(--p-ink); }
+.prices .rows__value { font: 700 20px/1.4 var(--font-text); font-variant-numeric: tabular-nums; letter-spacing: 0; white-space: nowrap; }
+.prices .rows__unit { font-size: 14px; font-weight: 500; color: var(--muted); margin-right: 2px; }
+.prices .rows__value--free { color: var(--p-accent); }
+.rows__meta { grid-column: 1; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.rows__meta { column-gap: var(--s-4); row-gap: 2px; }
+.rows__meta > li { font-size: 14px; line-height: 1.5; color: var(--muted); }
+.prices > li { padding-block: var(--s-3); }
+#range .grid--top, #reviews .grid--top { align-items: stretch; }
+.range__pics { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: var(--s-5); min-height: 360px; }
+.range__pics .frame { margin: 0; height: 100%; border-radius: var(--r-lg); overflow: hidden; }
+.range__pics img { width: 100%; height: 100%; object-fit: cover; }
+
+/* reviews on the brand band */
+.reviews__note { margin-top: var(--s-3); font-size: 14px; }
+.reviews__pic { margin: 0; min-height: 360px; border-radius: var(--r-lg); overflow: hidden; }
+.reviews__pic img { width: 100%; height: 100%; object-fit: cover; }
+.quotes { display: grid; gap: var(--s-5); align-content: start; }
+.quote-card { margin: 0; padding: var(--s-5) var(--s-6); background: var(--p-bg); color: var(--p-ink); display: grid; gap: var(--s-3); }
+.quote-card blockquote { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.55; }
+.quote-card figcaption { font-size: 14px; color: var(--p-muted); }
+
+/* the calculator (design A) */
+.calc { background: var(--kraft-2); color: var(--p-ink); padding: var(--s-6); display: grid; gap: var(--s-4); }
+.calc__h { font: 600 16px/1.4 var(--font-text); margin-bottom: var(--s-3); padding: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: 0; padding: 0; border: 0; min-width: 0; }
+.chips legend { width: 100%; }
+.chip { position: relative; display: inline-flex; }
+.chips input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; appearance: none; background: transparent; border: 0; border-radius: 999px; cursor: pointer; }
+.chip { border-radius: 999px; box-shadow: inset 0 0 0 2px var(--p-ink); background: var(--die); }
+.chip:has(input:checked) { background: var(--p-ink); }
+.chips label { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); font-weight: 600; cursor: pointer; }
+.chips input:checked + label { color: var(--p-bg); }
+.calc__qty label { font-weight: 600; font-size: 14px; }
+.stepper { display: flex; align-items: center; gap: var(--s-2); }
+.step { width: 48px; height: 48px; flex: none; border: 0; border-radius: 999px; background: var(--p-ink); color: var(--p-bg); font: var(--display-weight) 26px/1 var(--font-display); cursor: pointer; }
+.step:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
+.calc .stepper input { flex: 1; min-width: 0; height: 48px; text-align: right; font: 700 24px/1 var(--font-text); font-variant-numeric: tabular-nums; background: var(--die); border: 2px solid var(--p-ink); border-radius: var(--r-sm); padding: 0 var(--s-4); }
+.stepper__u { font-weight: 600; }
+.meter { position: relative; height: 44px; }
+.meter::before { content: ""; position: absolute; inset: 0 0 auto; height: 16px; border-radius: 999px; background: var(--die); box-shadow: inset 0 0 0 2px var(--p-ink); }
+.meter__bar { position: absolute; inset: 0 0 auto; height: 16px; border-radius: 999px; background: var(--p-accent); transform-origin: left; transform: scaleX(0.5); transition: transform 220ms cubic-bezier(.22, 1, .36, 1); }
+.meter__mark { position: absolute; top: 20px; font-size: 13px; font-weight: 600; translate: -50% 0; white-space: nowrap; }
+.meter__mark::before { content: ""; position: absolute; left: 50%; top: -20px; height: 16px; border-left: 2px dashed var(--p-ink); }
+.meter__mark--min { left: 25%; } .meter__mark--from { left: 50%; }
+.calc__total { display: block; font: 700 var(--t-h2)/1.15 var(--font-text); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.calc__note { font-weight: 600; font-size: 16px; }
+
+/* the die-line (design A), redrawn from the size inputs (design C) */
+.dieline { display: grid; gap: var(--s-5); align-content: start; }
+.dieline__fig { margin: 0; }
+.dieline__fig svg { width: 100%; height: auto; display: block; }
+.d-net { fill: var(--kraft); }
+.d-fold { fill: none; stroke: var(--kraft-deep); stroke-width: 1.5; stroke-dasharray: 7 5; }
+.d-cut { fill: none; stroke: var(--p-accent); stroke-width: 3; stroke-linejoin: round; }
+.d-print { fill: var(--die); stroke: var(--p-ink); stroke-dasharray: 4 4; }
+.d-logo { font: var(--display-weight) 26px var(--font-display); fill: var(--p-ink); }
+.d-dim { font: 600 22px var(--font-text); fill: var(--p-muted); }
+.size { margin: 0; padding: 0; border: 0; min-width: 0; }
+.size legend { font-size: 14px; font-weight: 600; margin-bottom: var(--s-2); padding: 0; }
+.size__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); }
+
+/* the order form */
+.order-row { align-items: start; }
+.form.order { grid-template-columns: minmax(0, 1fr); }
+.agree { grid-template-columns: auto minmax(0, 1fr); align-items: start; column-gap: var(--s-3); }
+.agree input[type="checkbox"] { width: 24px; height: 24px; margin: 1px 0 0; padding: 0; accent-color: var(--action); }
+.agree label { font-size: 16px; min-height: 44px; display: flex; align-items: center; margin-top: -10px; }
+.agree .agree__info, .agree .field__error { grid-column: 1 / -1; }
+.agree__info { font-size: 14px; font-weight: 400; color: var(--muted); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.order__aside { display: grid; gap: var(--s-4); justify-items: start; }
+.order__reply { font-size: 20px; line-height: 1.5; font-weight: 600; }
+.order__hours { color: var(--muted); }
+
+/* the close and the footer */
+.close__word { font-family: var(--font-display); line-height: 1.2; color: var(--p-accent); }
+.footer__note { color: var(--muted); }
+
+@media (max-width: 639px) {
+  .fill__pic { height: 160px; }
+  .size__row { gap: var(--s-2); }
+  .range__pics { gap: var(--s-3); }
+}
+@media (prefers-reduced-motion: reduce) { .meter__bar { transition: none; } }
+@media (max-width: 1023px) {
+  #range .grid--top, #reviews .grid--top { align-items: start; }
+  .range__pics, .reviews__pic { min-height: 0; }
+  .range__pics { grid-template-rows: none; }
+  .range__pics .frame, .reviews__pic { height: auto; aspect-ratio: 3 / 2; }
+}
+/* a phone: the sections that stack taller than a screen take two (house rule 3) */
+@media (max-width: 639px) {
+  #worries, #range, footer.closing { --hm: 2; }
+  .reviews__pic { aspect-ratio: 16 / 9; }
+  .range__pics .frame { aspect-ratio: 1; }
+  main > #steps[data-moment]:not(.is-live) .mo-pc__visual > img { aspect-ratio: 10 / 11; max-height: none; }
+  .quotes { gap: var(--s-4); }
+  .quote-card blockquote { font-size: 16px; }
+  .quote-card { gap: var(--s-2); padding-top: var(--s-3); }
+}
+/* the steps at rest (under 1024 the moment is static) run past one screen: give them two */
+@media (max-width: 1023px) {
+
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .fills > .fill { grid-column: auto / span 4; }
+  .fill__pic { height: 160px; }
+}
+/* below desktop the quotes run the full width: plain on the band, a kraft rule above each, text on the left line */
+@media (max-width: 1023px) {
+  .quote-card { background: none; color: inherit; border: 0; border-top: 4px solid var(--kraft); border-radius: 0; box-shadow: none; padding: var(--s-4) 0 0; }
+  .quote-card figcaption { color: inherit; opacity: .85; }
+}
+/* below desktop the calculator sits on the page itself, its rows on the page's lines */
+@media (max-width: 1023px) {
+  .calc { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; }
+  .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chips legend { grid-column: 1 / -1; }
+  .chip, .chips label { width: 100%; }
+}
+
+/* phone only: the steps at rest stack past one screen, so they take two */
+@media (max-width: 639px) {
+  main > #steps[data-moment]:not(.is-live) { min-height: 200vh; min-height: 200svh; }
+}
+/* tablet (640-1023): every section one screen, the range two, the quote two */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #range { --h: 2; }
+  .range__pics { gap: var(--s-5); }
+  .range__pics .frame { aspect-ratio: 4 / 3; }
+  main > #steps[data-moment]:not(.is-live) .mo-pc__visual > img { max-height: 18svh; }
+  .reviews__pic { aspect-ratio: 2 / 1; }
+  .quotes { gap: var(--s-4); }
+  .quote-card blockquote { font-size: 17px; }
+  #quote .group > .grid > .calc, #quote .group > .grid > .dieline { grid-column: auto / span 6; }
+  .meter__mark { display: none; }
+  .meter { height: 16px; }
+  .calc .stepper input { padding: 0 var(--s-3); }
+}
+@media (max-width: 1023px) { .meter__mark { display: none; } .meter { height: 16px; } }
+.chips input:focus-visible { outline: 2px solid var(--p-ink); outline-offset: -6px; }
+.chips input:checked:focus-visible { outline-color: var(--kraft-2); }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .order-row > .order__aside, .order-row > .form.order { grid-column: 1 / -1; }
+  .form.order { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-row { row-gap: var(--s-6); }
+}
+/* tablet: the calculator and the die-line share the quote's first screen, both down to its foot */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #quote .group > .grid { flex: 1 1 auto; align-items: stretch; }
+  .calc { align-content: start; }
+  .calc .calc__total { margin-top: auto; }
+  .calc { display: flex; flex-direction: column; gap: var(--s-4); }
+  .dieline { display: flex; flex-direction: column; }
+  .dieline__fig { flex: 1 1 auto; aspect-ratio: auto; min-height: 200px; display: grid; align-items: center; }
+  .dieline__fig svg { height: auto; }
+}
+
+/* the footer's line about the company is text, in the text face */
+.closing__links .footer__lede { font: 500 var(--t-lead)/1.5 var(--font-text); letter-spacing: 0; max-width: 30ch; }
+
+/* tablet: the worries figures and padding fit the three narrow cards */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .fill { padding: var(--s-4); }
+  .fill__pic { margin: calc(var(--s-4) * -1) calc(var(--s-4) * -1) var(--s-2); }
+  .fill__fig { font-size: 28px; }
+}
+@media (max-width: 639px) {
+  .closing__links .footer__lede { font-size: 16px; }
+}
+/* tablet footer: the lede over the row, the three link columns across the full width */
+@media (min-width: 640px) and (max-width: 1023px) {
+  footer.closing .closing__links > .grid > .stack-4 { grid-column: 1 / -1; }
+  footer.closing .closing__links .footer__col { grid-column: auto / span 4; }
+}
+/* desktop and tablet close: the photograph takes what the heading and the links leave, never runs under them */
+@media (min-width: 640px) {
+  footer.closing > .wrap { row-gap: var(--s-7); }
+  .closing__cta > .close__media { min-height: 0; }
+}
+
+/* the request sheet: what the form will send, kept in step with the calculator and the size */
+.order__aside .sheet { justify-self: stretch; margin-top: var(--s-5); padding: var(--s-6); background: var(--kraft-2); color: var(--p-ink);
+  border-radius: var(--r-lg); border-top: 2px dashed var(--kraft-deep); }
+.sheet__h { font: 600 16px/1.4 var(--font-text); margin-bottom: var(--s-4); }
+.sheet__rows { margin: 0; display: grid; }
+.sheet__rows > div { display: flex; justify-content: space-between; gap: var(--s-4); padding: var(--s-3) 0; border-top: 1px solid color-mix(in srgb, var(--p-ink) 14%, transparent); }
+.sheet__rows dt { color: color-mix(in srgb, var(--p-ink) 70%, transparent); }
+.sheet__rows dd { margin: 0; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+
+/* desktop: the worries cards and the quote's first row reach the foot of their screen; the statement sits large in the middle */
+@media (min-width: 1024px) {
+  #quote .group { display: flex; flex-direction: column; }
+  #worries .fill__pic { height: clamp(200px, calc(100svh - 560px), 420px); }
+  /* the cards keep their own height under the heading; the spare room falls below them, before the form's screen, not inside the calculator */
+  #quote .group > .grid { flex: 1 1 auto; align-content: start; align-items: stretch; }
+  .calc { display: flex; flex-direction: column; gap: var(--s-4); }
+  .calc .calc__total { margin-top: var(--s-3); padding-top: var(--s-4); border-top: 1px solid color-mix(in oklab, var(--p-ink) 14%, transparent); }
+  .dieline { display: flex; flex-direction: column; }
+  .dieline__fig { flex: 1 1 auto; aspect-ratio: auto; display: grid; align-items: center; }
+  #promise > .wrap { min-height: 100%; display: grid; align-content: start; }
+  /* set high, not centred: centred, its last line shares the screen with the reviews heading while scrolling */
+  #promise .mo-wh__text { margin-top: 0; }
+  #promise .mo-wh__text { font-size: clamp(54px, 5.3vw, 84px); max-width: none; line-height: 1.12; }
+}
+/* phone and tablet: the calculator sits right above the stacked form, so the request sheet stays off */
+@media (max-width: 1023px) { .order__aside .sheet { display: none; } }
+
+/* the hero: a stack of printed boxes that topples when pressed (hero-boxes.js) on the page's ground */
+.hero--boxes, .hero--boxes[data-tone] { background: var(--bg); }
+.hero--boxes > .boxes__canvas { display: block; cursor: pointer; touch-action: manipulation; }
+.hero--boxes > .wrap { pointer-events: none; }
+.hero--boxes .hero__text, .hero--boxes .boxes__reset { pointer-events: auto; }
+.boxes__ui { margin-top: var(--s-5); display: flex; align-items: center; min-height: 44px; }
+.boxes__hint { margin: 0; font-size: 14px; color: var(--muted); transition: opacity 200ms ease-out; }
+.boxes__hint.is-gone { display: none; }
+.boxes__reset { min-height: 44px; padding: 0 var(--s-4); border-radius: 999px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--p-ink);
+  font: 600 14px/1 var(--font-text); cursor: pointer; transition: scale 140ms var(--ease-out-strong), background-color 150ms ease; }
+.boxes__reset:hover { background: var(--kraft-2); }
+.boxes__reset:not(:disabled):active { scale: 0.96; }
+.boxes__reset:focus-visible { outline: 2px solid var(--p-ink); outline-offset: 2px; }
+@media (max-width: 639px) { .hero--boxes { --photo: 40svh; } }
+
+/* worries: the cards answer questions and link nowhere, so they stay still on hover
+   (a lift would promise a click that never comes) */
+
+
+/* worries as asked and answered: the question in the text face, the answer one short line in the display face */
+.fill__q { font: 600 18px/1.4 var(--font-text); letter-spacing: 0; margin: 0; }
+.fill__fig { margin-top: var(--s-1); font-size: clamp(24px, 2.1vw, 30px); line-height: 1.25; }
+
+/* reviews: one quote leads on its sticker, the other two sit plain on the green under a rule */
+@media (min-width: 1024px) { .quote-card--lead blockquote { font-size: 22px; line-height: 1.5; } }
+@media (min-width: 1024px) {
+  .quote-card:not(.quote-card--lead) { background: none; color: inherit; border: 0; border-top: 2px solid color-mix(in srgb, currentColor 35%, transparent); border-radius: 0; box-shadow: none; padding: var(--s-4) 0 0; }
+  .quote-card:not(.quote-card--lead) blockquote { font-size: 17px; font-weight: 500; }
+  .quote-card:not(.quote-card--lead) figcaption { color: inherit; opacity: .85; }
+}
+
+
+
+/* bigger moments (client asked 2026-12-10) */
+/* the statement: words wait almost invisible and come up to full ink as the scroll reaches them */
+@media (prefers-reduced-motion: no-preference) {
+  #promise.mo-wh .mo-w { color: color-mix(in oklab, var(--ink) 38%, var(--bg)); transition: color 320ms ease-out; }
+  #promise.mo-wh .mo-w.is-on { color: var(--ink); }
+}
+/* the order steps: each photograph wipes up from the bottom over the last one and settles from a zoom */
+@media (prefers-reduced-motion: no-preference) {
+  #steps.is-live .mo-pc__visual { opacity: 1; transform: none; clip-path: inset(100% 0 0 0); transition: clip-path 700ms var(--ease-out-strong); }
+  #steps.is-live .mo-pc__visual > img { scale: 1.06; transition: scale 1000ms var(--ease-out-strong); }
+  #steps.is-live .mo-pc__visual.is-on, #steps.is-live .mo-pc__visual.is-past { clip-path: inset(0 0 0 0); }
+  #steps.is-live .mo-pc__visual.is-on > img, #steps.is-live .mo-pc__visual.is-past > img { scale: 1; }
+  #steps.is-live .mo-pc__step h3 { transition: color 240ms ease, translate 280ms var(--ease-out-strong); }
+  #steps.is-live .mo-pc__step.is-on h3 { translate: 8px 0; }
+  #steps.is-live .mo-pc__step.is-on { border-left-width: 4px; }
+}
+
+/* marker highlight on the statement's two facts: a highlighter stroke draws left to right under the phrase
+   once the scroll has lit its last word (and wipes back when the visitor scrolls up). The phrase stays ink,
+   not the accent. Without script or under reduced motion the stroke simply stands. */
+:root { --marker: color-mix(in oklab, #f2c94c 92%, transparent); }
+#promise .mo-wh__text strong {
+  font-weight: inherit; color: inherit;
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 90% / 100% 0.56em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  padding-inline: 0.06em; margin-inline: -0.06em;
+}
+#promise.mo-wh strong .mo-w.is-on { color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  #promise.mo-wh .mo-wh__text strong { background-size: 0% 0.56em; transition: background-size 700ms cubic-bezier(0.2, 0, 0, 1); }
+  #promise.mo-wh .mo-wh__text strong:not(:has(.mo-w:not(.is-on))) { background-size: 100% 0.56em; }
+}
+
+
+/* the three questions at different sizes on desktop: the first, the one most asked, takes half the row */
+@media (min-width: 1024px) {
+  .fills > .fill:first-child { grid-column: span 6; }
+  .fills > .fill:not(:first-child) { grid-column: span 3; }
+}
+
+/* small links get a full 44px touch target without changing how they read */
+.nav__logo { display: inline-flex; align-items: center; min-height: 44px; }
+.agree__info .link, .footer a[href="privacy.html"] { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* phone: fill the screens with content instead of blank (each section still one or two screens) */
+@media (max-width: 639px) {
+  #worries .fill__pic { height: 290px; }
+  #promise .mo-wh__text { font-size: 48px; line-height: 1.24; margin-top: 6svh; }
+}
+
+/* the order steps carry their number, so the visitor knows where in the three they are */
+#steps .mo-pc__steps { counter-reset: step; }
+#steps .mo-pc__step { counter-increment: step; }
+#steps .mo-pc__step h3::before { content: counter(step); display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: 0.5em; border-radius: 50%; background: var(--p-accent); color: var(--p-accent-ink); font: 700 0.8em/1 var(--font-text); vertical-align: 0.1em; }
+
+
+/* the footer's reach block: hours, mail, where, as quiet label and value rows */
+.footer__reach { display: grid; gap: var(--s-3); margin-inline: 0; margin-bottom: 0; }
+.footer__reach > div { display: grid; row-gap: 2px; }
+.footer__reach dt { font-size: 14px; color: var(--muted); }
+.footer__reach dd { margin: 0; font-size: 16px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.footer__reach a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* the review photo: the "FRAGILE" tape sits at the right edge; the frame shows the left 70% of the picture (source is 1280 wide, so no upscale) */
+#reviews .frame__img { transform: scale(1.4); transform-origin: 0% 45%; }
+
+/* the footer's link lists: a 44px row each wherever a finger is likely (tablet and phone) */
+@media (max-width: 1023px) {
+  footer.closing .footer__col ul { gap: 0; }   /* the 44px rows carry the spacing, as on the phone */
+  footer.closing .footer__col a, footer.closing .credits { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+}
+
+
+/* one grade for the stand-in photographs, so frames from different shoots read as one set:
+   a little warmer toward kraft, a little less saturated, the same light as the rendered boxes */
+img[data-source="stand-in"] { filter: sepia(0.16) saturate(0.86) contrast(1.04) brightness(1.01); }
+
+/* ---- interaction polish ------------------------------------------------------------------- */
+:root { --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1); }
+
+/* the +/- steppers are pressed again and again: an instant answer to each press, a hover tint on
+   pointers, and never a scale while disabled */
+.step { transition: scale 120ms var(--ease-out-strong), background-color 150ms ease; }
+.step:not(:disabled):active { scale: 0.94; }
+@media (hover: hover) and (pointer: fine) {
+  .step:hover { background: color-mix(in oklab, var(--p-ink) 84%, var(--p-bg)); }
+}
+
+/* the product chips: the fill and the label colour cross together, the chip gives under the finger */
+.chip { transition: background-color 160ms ease, scale 120ms var(--ease-out-strong); }
+.chips label { transition: color 160ms ease; }
+.chip:has(input:active) { scale: 0.97; }
+@media (hover: hover) and (pointer: fine) {
+  .chip:has(input:not(:checked):hover) { background: color-mix(in oklab, var(--die) 88%, var(--p-ink)); }
+}
+
+/* a field's error eases in beside the field instead of popping (display toggles via [hidden]) */
+.field__error:not([hidden]) {
+  transition: opacity 160ms var(--ease-out-strong), translate 160ms var(--ease-out-strong);
+  @starting-style { opacity: 0; translate: 0 -3px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .field__error:not([hidden]) { transition-property: opacity; @starting-style { translate: none; } }
+  .step:not(:disabled):active, .chip:has(input:active) { scale: 1; }
+}
+
+/* ---- scroll-through pass ------------------------------------------------------------------ */
+/* the statement breaks by phrase on wide screens only; narrower screens wrap on their own */
+@media (max-width: 1023px) { .br-lg { display: none; } }
+@media (min-width: 1024px) { #promise { display: flex; flex-direction: column; } #promise > .wrap { flex: 1 1 auto; } }
+
+/* price rows on a phone: the description and the terms use the full row, not the column left of the price */
+@media (max-width: 639px) {
+  .prices > li > p, .prices > li > .rows__meta { grid-column: 1 / -1; }
+}
+
+/* 44px links keep their underline under the words: the height comes from padding, the line from the content box */
+.agree__info .link, footer.closing :is(.footer__col a, .footer__legal a, .footer__reach a, .credits) {
+  display: inline-flex; align-items: center; min-height: 44px;
+  /* !important: the motion layer's padding-bottom: 2px sits on a heavier selector and would take the bottom half */
+  padding-block: calc((44px - 1lh) / 2 + 0.5px) !important; background-origin: content-box;
+}
+.footer__legal { align-items: center; }
+
+/* desktop footer: the brand column widens and the reach rows sit side by side, so the closing picture keeps its height */
+@media (min-width: 1024px) {
+  footer.closing .closing__links > .grid > .stack-4 { grid-column: span 6; }
+  footer.closing .closing__links .footer__col { grid-column: auto / span 2; }
+  .footer__reach { grid-template-columns: repeat(3, auto); justify-content: start; column-gap: var(--s-7); }
+}
+/* desktop closing strip: the lined-up sample sizes, kept to their floor line */
+.close__media > picture { position: absolute; inset: 0; display: block; }
+.close__media > picture > img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--pos, 50% 50%); }
+@media (min-width: 1024px) { .close__media > picture > img { object-position: 50% 72%; } }
+

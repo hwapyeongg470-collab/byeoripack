@@ -1,0 +1,5 @@
+# design-check workspace: screenshots, Chrome profiles, gate logs
+.taste-skill/
+Thumbs.db
+desktop.ini
+.DS_Store

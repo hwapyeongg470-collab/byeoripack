@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ko" data-type="product" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>벼리팩: 500개부터 주문하는 친환경 인쇄 박스</title>
+<meta name="description" content="경기 김포의 인쇄 박스 제작사입니다. 로고를 넣은 택배 박스를 500개부터 만들고, 실물 샘플은 1회 무료로 보내 드립니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="벼리팩: 500개부터 주문하는 친환경 인쇄 박스">
+<meta property="og:description" content="로고를 넣은 택배 박스를 500개부터 만듭니다. 실물 샘플은 1회 무료입니다.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#faf8f4">
+<!-- <link rel="canonical" href="https://byeoripack.example/"> : the client's domain is still to come -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #faf8f4; --p-surface: #efe8dc; --p-ink: #1f1a17; --p-muted: #6b625a;
+  --p-accent: #2f5d46; --p-accent-ink: #faf8f4; --p-action: #2f5d46; --p-action-ink: #faf8f4;
+  --p-inv-bg: #1f1a17; --p-inv-surface: #2c2723; --p-inv-ink: #faf8f4; --p-inv-muted: #9f9b97;
+  --p-inv-accent: #faf8f4; --p-inv-accent-ink: #1f1a17; --p-inv-action: #faf8f4; --p-inv-action-ink: #1f1a17;
+  /* the client's own faces, chosen with the client: Gasoek One for headings and figures, SUIT for text */
+  --font-display: "Gasoek One", "Malgun Gothic", system-ui, sans-serif;
+  --font-text: "SUIT Variable", "SUIT", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.01em;
+  --display-tracking-xl: -0.015em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<!-- type: product (site-kind other): custom printed boxes, bags and paper fill made to order in Gimpo
+     deal: hero photo, nav nav-cards, close close-word, footer footer-columns, rhythm brand-band, buttons solid,
+           mark wordmark (replaced by the client's logo), grounds none (kind other)
+     palette: the client's own logo colours through start.mjs brand: forest green #2F5D46 as the one accent,
+           kraft #B08D62 for marks, cream #FAF8F4 as the ground; ink #1F1A17
+     moments: word-highlight in #promise (the brief's own statement), pinned-chapters in #steps (how an order goes)
+     from design A: die-cut sticker cards (white edge, hard shadow; set straight for the grid), the quantity calculator,
+           the box die-line; from design C: the price rows with a condition column, the size inputs that
+           redraw the box, the plain reply-time line -->
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">본문으로 건너뛰기</a>
+    <a class="nav__logo" href="#top" aria-label="벼리팩 처음으로"><span class="logo" role="img" aria-label="벼리팩"></span></a>
+    <nav class="nav__links" aria-label="주요 메뉴">
+      <div class="nav__item"><a class="nav__link" href="#reviews">후기</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#range">품목 <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#range">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f50509715-500.jpg" alt="뚜껑을 연 갈색 골판지 택배 박스" width="500" height="394" data-source="stand-in" data-subject="product"></div>
+              <span class="t-card">맞춤 인쇄 박스</span>
+              <span class="t-small muted">로고를 넣은 택배 박스, 개당 450원부터</span>
+            </a>
+            <a class="menu-card span-4" href="#range">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f120365145-500.jpg" alt="종이 완충재 위에 병을 눕혀 포장하는 손" width="500" height="333" data-source="stand-in" data-subject="product in use"></div>
+              <span class="t-card">친환경 종이 완충재</span>
+              <span class="t-small muted">비닐 대신 종이로 보호, 롤당 28,000원부터</span>
+            </a>
+            <a class="menu-card span-4" href="#quote">
+              <div class="panel"><img class="frame__img" src="assets/img/mock-box-stack-960.jpg" srcset="assets/img/mock-box-stack-500.jpg 500w, assets/img/mock-box-stack-960.jpg 960w, assets/img/mock-box-stack.jpg 1280w" sizes="400px" alt="벼리팩 로고를 인쇄한 크라프트 박스 여러 개를 쌓은 모습" width="1280" height="853" data-source="mockup" data-subject="product"></div>
+              <span class="t-card">실물 샘플</span>
+              <span class="t-small muted">대량 생산 전에 손으로 확인, 1회 무료</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#steps">진행</a></div>
+      <div class="nav__item"><a class="nav__link" href="#quote">견적</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#quote">견적 요청하기</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="메뉴">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo hero--boxes" data-enter data-calm="left" data-box="none" data-tone="light" aria-labelledby="hero-h">
+    <canvas class="hero__bg boxes__canvas" data-boxes aria-hidden="true"></canvas>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">500개부터 주문하는 친환경 인쇄 박스</h1>
+        <p class="hero__lead">로고와 브랜드 색을 넣은 택배 박스를 FSC 인증 원지로 만듭니다.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#quote" data-pick="샘플">무료 샘플 신청</a></div>
+        <div class="boxes__ui"><p class="boxes__hint" aria-hidden="true">박스 더미를 눌러 보세요</p><button class="boxes__reset" type="button" hidden>박스 다시 쌓기</button></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="worries" aria-labelledby="worries-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="worries-h">처음 주문할 때 많이 묻는 것</h2></div>
+      <ul class="grid fills">
+        <li class="fill diecut fill--brand span-4">
+          <div class="fill__pic"><img src="assets/img/mock-box-stack-960.jpg" srcset="assets/img/mock-box-stack-500.jpg 500w, assets/img/mock-box-stack-960.jpg 960w, assets/img/mock-box-stack.jpg 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 100vw, 640px" alt="벼리팩 로고를 인쇄한 크라프트 박스 여러 개를 쌓은 모습" width="1280" height="853" loading="lazy" decoding="async" data-source="mockup" data-subject="product"></div>
+          <h3 class="fill__q">최소 수량이 얼마예요?</h3>
+          <p class="fill__fig">500개부터 받습니다.</p>
+          <p class="fill__a">필요한 만큼만 주문하세요. 3,000개를 창고에 쌓아 둘 필요가 없습니다.</p>
+        </li>
+        <li class="fill diecut fill--kraft span-4">
+          <div class="fill__pic"><img src="assets/img/photo-f79777145-500.jpg" srcset="assets/img/photo-f79777145-500.jpg 500w, assets/img/photo-f79777145-960.jpg 960w" sizes="(max-width: 1023px) 100vw, 400px" alt="인쇄기 안에서 잉크를 옮기는 금속 롤러" width="500" height="375" loading="lazy" decoding="async" data-source="stand-in" data-subject="printing"></div>
+          <h3 class="fill__q">인쇄 색이 화면과 다르면요?</h3>
+          <p class="fill__fig">샘플로 먼저 봅니다.</p>
+          <p class="fill__a">생산 전에 실물을 받아 색과 두께를 확인하세요. 샘플은 1회 무료입니다.</p>
+        </li>
+        <li class="fill diecut fill--ink span-4">
+          <div class="fill__pic"><img src="assets/img/mock-box-pallet-960.jpg" srcset="assets/img/mock-box-pallet-500.jpg 500w, assets/img/mock-box-pallet-960.jpg 960w, assets/img/mock-box-pallet.jpg 1280w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 80vw, 600px" alt="출고를 위해 팔레트 위에 2단으로 쌓은 벼리팩 인쇄 박스" width="1280" height="853" loading="lazy" decoding="async" data-source="mockup" data-subject="product"></div>
+          <h3 class="fill__q">언제 받을 수 있어요?</h3>
+          <p class="fill__fig">10~14일이면 출고합니다.</p>
+          <p class="fill__a">출고일은 견적서에 적어 드리고, 그날 보냅니다.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section statement" id="promise" data-moment="word-highlight" aria-label="벼리팩이 일하는 방식">
+    <div class="wrap">
+      <p class="mo-wh__text">벼리팩은 경기 김포에서<br class="br-lg"> <strong>FSC 인증 종이로만</strong><br class="br-lg"> 박스를 찍습니다.<br class="br-lg"> 다 쓴 박스는 테이프만 떼고<br class="br-lg"> <strong>종이류로 분리배출하면</strong> 됩니다.</p>
+    </div>
+  </section>
+
+  <section class="section ground-brand" id="reviews" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="reviews-h">먼저 써 본 곳의 이야기</h2><p class="reviews__note">아래 후기는 포트폴리오용 예시이며, 업체명도 모두 가상입니다.</p></div>
+      <div class="grid grid--top">
+        <div class="quotes span-6">
+          <figure class="quote-card quote-card--lead diecut">
+            <blockquote>“다른 곳은 최소 3,000개라서 포기하려던 참이었어요. 500개로 시작해서 반응을 보고 지금은 매달 2만 개씩 주문합니다.”</blockquote>
+            <figcaption>온결 스킨, 화장품 쇼핑몰 대표 (예시)</figcaption>
+          </figure>
+          <figure class="quote-card diecut">
+            <blockquote>“견적서, 인증서, 납기 일정을 한 번에 받아서 팀장님께 바로 보고했어요.”</blockquote>
+            <figcaption>중소 식품 제조사, 구매팀 과장 (예시)</figcaption>
+          </figure>
+          <figure class="quote-card diecut">
+            <blockquote>“정기 주문으로 바꾸고 나서 재고가 떨어질 걱정이 없어졌어요. 매장 12곳의 품질 차이도 없습니다.”</blockquote>
+            <figcaption>브레드룸, 베이커리 프랜차이즈 운영팀 (예시)</figcaption>
+          </figure>
+        </div>
+        <figure class="frame frame--photo reviews__pic span-6"><img class="frame__img" src="assets/img/photo-f120365144.jpg" srcset="assets/img/photo-f120365144-500.jpg 500w, assets/img/photo-f120365144-960.jpg 960w, assets/img/photo-f120365144.jpg 1280w" sizes="(max-width: 639px) 140vw, (max-width: 1023px) 200vw, 1280px" width="1280" height="853" alt="골판지 박스에 종이 완충재를 채우는 두 손" loading="lazy" decoding="async" data-source="stand-in" data-subject="product in use"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="range" aria-labelledby="range-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="range-h">품목과 시작 가격</h2><p class="t-lead">정확한 금액은 크기와 인쇄를 보고 견적서로 드립니다.</p></div>
+      <div class="grid grid--top">
+        <ul class="rows prices span-6">
+          <li><span class="rows__name">맞춤 인쇄 박스</span><p>로고와 브랜드 색을 넣은 택배 박스</p><ul class="rows__meta"><li>500개부터 주문</li><li>이 단가는 1,000개부터</li><li>납기 10~14일</li></ul><span class="rows__value"><small class="rows__unit">개당</small> 450원</span></li>
+          <li><span class="rows__name">친환경 종이 완충재</span><p>비닐 대신 종이로 보호해, 받는 고객도 분리배출이 쉽습니다.</p><ul class="rows__meta"><li>롤 단위 주문</li><li>납기 3~5일</li></ul><span class="rows__value"><small class="rows__unit">롤당</small> 28,000원</span></li>
+          <li><span class="rows__name">종이 쇼핑백</span><p>매장용 인쇄 쇼핑백</p><ul class="rows__meta"><li>500개부터 주문</li><li>정기 주문 가능</li><li>납기 10~14일</li></ul><span class="rows__value"><small class="rows__unit">개당</small> 380원</span></li>
+          <li><span class="rows__name">패키지 디자인</span><p>박스 구조와 그래픽을 함께 설계합니다.</p><ul class="rows__meta"><li>제작 주문 시 할인</li><li>기간 5~7일</li></ul><span class="rows__value">300,000원</span></li>
+          <li><span class="rows__name">실물 샘플</span><p>대량 생산 전에 색상, 크기, 두께를 손으로 확인합니다.</p><ul class="rows__meta"><li>기간 3~5일</li></ul><span class="rows__value rows__value--free">1회 무료</span></li>
+        </ul>
+        <div class="range__pics span-6">
+          <figure class="frame frame--photo range__tall"><img class="frame__img" src="assets/img/photo-f120365145.jpg" srcset="assets/img/photo-f120365145-500.jpg 500w, assets/img/photo-f120365145-960.jpg 960w, assets/img/photo-f120365145.jpg 1280w" sizes="(max-width: 1023px) 130vw, 640px" width="1280" height="853" alt="종이 완충재를 채운 상자에 병을 눕혀 포장하는 손" loading="lazy" decoding="async" data-source="stand-in" data-subject="product in use"></figure>
+          <figure class="frame frame--photo range__small"><img class="frame__img" src="assets/img/photo-f6534720.jpg" srcset="assets/img/photo-f6534720-500.jpg 500w, assets/img/photo-f6534720-960.jpg 960w, assets/img/photo-f6534720.jpg 1280w" sizes="(max-width: 1023px) 130vw, 640px" width="1280" height="960" alt="찢어진 골판지 단면에 드러난 물결 모양 골" loading="lazy" decoding="async" data-source="stand-in" data-subject="material"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="steps" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="steps-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="steps-h">주문은 이렇게 진행됩니다</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>크기와 수량을 보내 주세요</h3>
+            <p>영업일 하루 안에 견적서를 드립니다. 원지와 두께도 이때 같이 정합니다.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-f2606705-960.jpg" srcset="assets/img/photo-f2606705-500.jpg 500w, assets/img/photo-f2606705-960.jpg 960w" sizes="(max-width: 639px) 120vw, (max-width: 1023px) 100vw, 860px" alt="두께와 색이 다른 골판지 판을 비스듬히 쌓은 모습" width="960" height="720" loading="lazy" decoding="async" data-source="stand-in" data-subject="material"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>샘플을 손으로 확인하세요</h3>
+            <p>디자인이 정해지면 3~5일 안에 실물 샘플을 보내 드립니다. 색, 크기, 두께를 보고 고칠 곳을 말씀해 주세요.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-f50509715.jpg" srcset="assets/img/photo-f50509715-500.jpg 500w, assets/img/photo-f50509715-960.jpg 960w, assets/img/photo-f50509715.jpg 1280w" sizes="(max-width: 639px) 120vw, (max-width: 1023px) 100vw, 860px" alt="나무 바닥 위에 뚜껑을 활짝 연 골판지 박스" width="1280" height="1008" loading="lazy" decoding="async" data-source="stand-in" data-subject="product"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>생산해서 바로 보냅니다</h3>
+            <p>샘플을 승인하신 날부터 10~14일 안에 출고합니다. 배송은 전국 어디든 됩니다.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/mock-box-single-960.jpg" srcset="assets/img/mock-box-single-500.jpg 500w, assets/img/mock-box-single-960.jpg 960w, assets/img/mock-box-single.jpg 1280w" sizes="(max-width: 639px) 120vw, (max-width: 1023px) 100vw, 860px" alt="앞면에 벼리팩 로고를 인쇄하고 테이프로 봉한 크라프트 박스" width="1280" height="853" loading="lazy" decoding="async" data-source="mockup" data-subject="product"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+
+  <section class="section g2" id="quote" aria-labelledby="quote-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head"><h2 id="quote-h">크기와 수량만 알려주세요</h2><p class="t-lead">견적서는 영업일 기준 하루 안에 드립니다.</p></div>
+        <div class="grid grid--top">
+          <div class="calc diecut span-6">
+            <fieldset class="chips">
+              <legend class="calc__h">품목</legend>
+              <span class="chip"><input type="radio" name="product" id="p-box" value="인쇄 박스" form="order" checked><label for="p-box">인쇄 박스</label></span>
+              <span class="chip"><input type="radio" name="product" id="p-bag" value="쇼핑백" form="order"><label for="p-bag">종이 쇼핑백</label></span>
+              <span class="chip"><input type="radio" name="product" id="p-fill" value="완충재" form="order"><label for="p-fill">완충재</label></span>
+              <span class="chip"><input type="radio" name="product" id="p-sample" value="샘플" form="order"><label for="p-sample">실물 샘플</label></span>
+            </fieldset>
+            <div class="field calc__qty">
+              <label for="qty">수량 (500개 이상)</label>
+              <div class="stepper">
+                <button type="button" class="step" data-d="-100" aria-label="100개 줄이기">−</button>
+                <input id="qty" name="qty" type="text" inputmode="numeric" autocomplete="off" pattern="[0-9,\s]*" value="1,000" required form="order" aria-describedby="qty-err">
+                <span class="stepper__u" aria-hidden="true">개</span>
+                <button type="button" class="step" data-d="100" aria-label="100개 늘리기">+</button>
+              </div>
+              <p class="field__error" id="qty-err" hidden>수량은 500개 이상, 숫자로 적어 주세요.</p>
+            </div>
+            <div class="meter" aria-hidden="true"><span class="meter__bar"></span><span class="meter__mark meter__mark--min">500개</span><span class="meter__mark meter__mark--from">1,000개</span></div>
+            <output class="calc__total" for="qty" aria-live="polite">450,000원부터</output>
+            <p class="calc__note" id="calc-note">개당 450원, 납기 10~14일. 크기와 인쇄에 따라 달라집니다.</p>
+          </div>
+          <div class="dieline span-6">
+            <fieldset class="size">
+              <legend>박스 크기 (cm)</legend>
+              <div class="size__row">
+                <div class="field"><label for="size-w">가로</label><input id="size-w" name="w" type="number" inputmode="decimal" min="5" max="150" step="0.1" value="30" required form="order" aria-describedby="size-err"></div>
+                <div class="field"><label for="size-d">세로</label><input id="size-d" name="d" type="number" inputmode="decimal" min="5" max="150" step="0.1" value="22" required form="order" aria-describedby="size-err"></div>
+                <div class="field"><label for="size-h">높이</label><input id="size-h" name="h" type="number" inputmode="decimal" min="3" max="150" step="0.1" value="12" required form="order" aria-describedby="size-err"></div>
+              </div>
+              <p class="field__error" id="size-err" hidden>가로, 세로는 5~150cm, 높이는 3~150cm 사이로 적어 주세요.</p>
+            </fieldset>
+            <figure class="drawing dieline__fig" style="--ar: 1250 / 460" role="img" aria-label="택배 박스 전개도, 가로 300, 세로 220, 높이 120 밀리미터">
+              <svg viewBox="0 0 1250 460" aria-hidden="true" id="dieline-svg"></svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid--top order-row">
+        <div class="order__aside span-6">
+          <p class="order__reply">견적 문의는 무료입니다. 폼이 불편하면 전화로 물어보세요.</p>
+          <p class="order__hours">평일 08:30~17:30</p>
+          <a class="btn btn--secondary" href="tel:0310000000">031-000-0000 전화하기</a>
+          <div class="sheet">
+            <p class="sheet__h">이 내용으로 견적을 요청합니다</p>
+            <dl class="sheet__rows">
+              <div><dt>품목</dt><dd data-sheet="item">인쇄 박스</dd></div>
+              <div><dt>크기</dt><dd data-sheet="size">가로 300, 세로 220, 높이 120 mm</dd></div>
+              <div><dt>수량</dt><dd data-sheet="qty">1,000개</dd></div>
+              <div><dt>예상 금액</dt><dd data-sheet="total">450,000원부터</dd></div>
+              <div><dt>납기</dt><dd data-sheet="lead">10~14일</dd></div>
+            </dl>
+          </div>
+        </div>
+        <form class="form order span-6" id="order" action="mailto:sales@byeoripack.example" method="post" enctype="text/plain" data-endpoint="" data-fix="{n}개 항목을 확인해 주세요." data-sending="보내는 중입니다." data-sent="견적 요청을 받았습니다. 영업일 기준 하루 안에 회신합니다." data-failed="보내지 못했습니다. 적은 내용은 그대로 있으니 다시 눌러 주세요." novalidate>
+          <div class="field"><label for="company">회사명</label>
+            <input id="company" name="company" type="text" autocomplete="organization" required aria-describedby="company-err">
+            <p class="field__error" id="company-err" hidden>회사명이나 브랜드명을 적어 주세요.</p></div>
+          <div class="field"><label for="contact">이메일 또는 전화번호</label>
+            <input id="contact" name="contact" type="text" autocomplete="email" required pattern="^\s*([^\s@]+@[^\s@]+\.[^\s@]+|[0-9][0-9\- ]{7,}[0-9])\s*$" aria-describedby="contact-err">
+            <p class="field__error" id="contact-err" hidden>회신받을 이메일(@ 포함)이나 전화번호를 적어 주세요.</p></div>
+          <div class="field field--full"><label for="print">인쇄 내용</label>
+            <textarea id="print" name="print" rows="3" placeholder="예: 앞면 로고 1도 인쇄"></textarea></div>
+          <div class="field field--full agree">
+            <input id="agree" name="agree" type="checkbox" required aria-describedby="agree-err agree-info">
+            <label for="agree">개인정보 수집과 이용에 동의합니다.</label>
+            <p class="agree__info" id="agree-info">회사명과 연락처는 견적 회신에만 쓰고 3년 뒤 파기합니다. <a class="link" href="privacy.html">개인정보처리방침</a></p>
+            <p class="field__error" id="agree-err" hidden>동의해야 견적을 보낼 수 있습니다.</p>
+          </div>
+          <div class="hp" aria-hidden="true"><label for="website">비워 두세요</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">견적 요청하기</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="closing" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">샘플부터 받아 보세요</h2><p class="t-lead">실물을 보고 마음에 들 때 생산을 시작하세요. 샘플은 1회 무료입니다.</p></div>
+        <a class="btn btn--primary" href="#quote" data-pick="샘플">무료 샘플 신청<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><picture><source media="(min-width: 1024px)" srcset="assets/img/mock-box-lineup-1280.jpg 1280w, assets/img/mock-box-lineup.jpg 2400w" sizes="1280px" width="2400" height="300"><source media="(max-width: 639px)" srcset="assets/img/mock-box-sample-tall.jpg" width="720" height="1440"><img src="assets/img/mock-box-sample-960.jpg" srcset="assets/img/mock-box-sample-500.jpg 500w, assets/img/mock-box-sample-960.jpg 960w, assets/img/mock-box-sample.jpg 1600w" sizes="(max-width: 639px) 200vw, 1280px" alt="벼리팩 로고를 인쇄한 크기가 다른 샘플 박스 두 개" width="1600" height="600" loading="lazy" decoding="async" style="--pos: 53% 62%" data-source="mockup" data-subject="product"></picture></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-3 stack-4">
+          <a class="nav__logo" href="#top" aria-label="벼리팩 처음으로"><span class="logo" role="img" aria-label="벼리팩"></span></a>
+          <p class="footer__lede">경기 김포에서 친환경 인쇄 박스를 만듭니다. 대표 박서진.</p>
+          <dl class="footer__reach">
+            <div><dt>운영 시간</dt><dd>평일 08:30~17:30</dd></div>
+            <div><dt>이메일</dt><dd><a href="mailto:sales@byeoripack.example">sales@byeoripack.example</a></dd></div>
+            <div><dt>공장</dt><dd>경기 김포</dd></div>
+          </dl>
+        </div>
+        <div class="span-3 footer__col"><h3>품목</h3><ul><li><a href="#range">인쇄 박스</a></li><li><a href="#range">완충재</a></li><li><a href="#range">쇼핑백</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>진행</h3><ul><li><a href="#steps">주문 순서</a></li><li><a href="#quote" data-pick="샘플">실물 샘플</a></li><li><a href="#reviews">브랜드 후기</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>견적</h3><ul><li><a href="#quote">견적 요청</a></li><li><a href="mailto:sales@byeoripack.example">이메일 보내기</a></li><li><a href="tel:0310000000">전화하기</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 벼리팩 &nbsp; <a href="privacy.html">개인정보처리방침</a></span>
+        <span class="footer__note">이 사이트는 웹사이트 제작 포트폴리오를 위한 가상 기업입니다.</span>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="page.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js" defer></script>
+<script src="hero-boxes.js" defer></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
